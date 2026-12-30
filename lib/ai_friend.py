@@ -1,7 +1,7 @@
 import ollama
 
 HISTORY_FILE = 'chat_history.txt'
-MODEL = 'deepseek-r1'
+MODEL = 'llama4'
 
 def run():
     with open(HISTORY_FILE, 'r', encoding='utf-8') as f:
